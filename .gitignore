@@ -1,0 +1,10 @@
+# Not part of the entry: the downloaded kit, the bounty's own documents, the
+# transcript bundle and the local output of a test run.
+out/
+kit/
+kit.tar.gz
+transcripts.tar.gz
+system-prompt.txt
+TASK.md
+_requirements.json
+_skill.md
