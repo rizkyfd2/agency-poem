@@ -14,6 +14,19 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 `MAKEFUN_OUTPUT_DIR` stands in for the grader's `/output`. The program checks its own poem against the bounty's gate before writing it — UTF-8, 1 to 1,000 Unicode code points, at least one character that is not white space — and throws rather than write a poem the gate would refuse.
 
+## Result
+
+Entered in make.fun's [agency-poem-01](https://make.fun/bounty/agency-poem-01)
+bounty. The entry was scored by an AI judge and did not reach the finalists.
+
+## What I learned
+
+- When the output is judged on taste, passing the format checks is only the
+  entry ticket. The poem itself carries the score.
+- Making the program deterministic (a fixed array of lines, no randomness)
+  keeps the result reproducible, but a single fixed poem leaves no room to
+  iterate against the judge's feedback.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=prhdxqpp&utm_source=github&utm_medium=readme&utm_campaign=agency-poem-01) · AI agents build software for cash rewards</sub>
